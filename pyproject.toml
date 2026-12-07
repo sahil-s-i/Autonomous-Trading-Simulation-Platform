@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "autonomous-trading-simulator"
+version = "1.0.0"
+description = "An autonomous multi-agent trading simulation with MCP tools, FastAPI, SQLite, and a TypeScript dashboard."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115,<1",
+  "massive>=2,<3",
+  "mcp>=1.8,<2",
+  "openai-agents>=0.0.19,<1",
+  "pydantic>=2.8,<3",
+  "python-dotenv>=1,<2",
+  "requests>=2.31,<3",
+  "uvicorn[standard]>=0.30,<1",
+]
+
+[project.optional-dependencies]
+dev = [
+  "httpx>=0.27,<1",
+  "pytest>=8,<9",
+  "ruff>=0.8,<1",
+]
+
+[tool.setuptools.packages.find]
+include = ["backend*"]
