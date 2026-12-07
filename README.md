@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Autonomous Trading Simulator
 
 **Research thoughtfully. Trade virtually. Learn from every cycle.**
@@ -223,3 +224,6 @@ Screenshots can be added here after capturing the dashboard, for example under `
 - **Description:** An autonomous AI-powered trading simulation platform featuring multi-agent trading strategies, OpenAI Agents SDK, MCP tool integrations, FastAPI, SQLite persistence, and a real-time TypeScript dashboard.
 - **Tagline:** Research thoughtfully. Trade virtually. Learn from every cycle.
 - **Topics:** `ai-agents`, `algorithmic-trading`, `trading-simulator`, `openai-agents-sdk`, `model-context-protocol`, `mcp`, `fastapi`, `sqlite`, `typescript`, `vite`, `financial-education`
+=======
+
+>>>>>>> 34b344480223c2b975fed70f74eef75b3f74bdb0
