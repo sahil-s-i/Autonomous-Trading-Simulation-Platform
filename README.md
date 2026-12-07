@@ -208,8 +208,3 @@ Portfolio values and transactions persist in the local SQLite database between r
 - Simulated prices are deterministic generated quotes, not historical prices or forecasts.
 - Agent status is in memory and resets when the trading-floor process restarts. Account records, logs, and snapshots persist in SQLite.
 - The API has no authentication or multi-user isolation and is intended for local development and demonstration.
-
-## Possible next steps
-
-Possible extensions include a verified NSE/BSE quote provider with INR-denominated accounts, API authentication for multi-user use, and additional benchmark sources backed by documented historical data. These are not part of the current implementation.
-
