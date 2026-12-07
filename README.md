@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Autonomous Trading Simulator
 
 **Research thoughtfully. Trade virtually. Learn from every cycle.**
@@ -214,16 +213,3 @@ Portfolio values and transactions persist in the local SQLite database between r
 
 Possible extensions include a verified NSE/BSE quote provider with INR-denominated accounts, API authentication for multi-user use, and additional benchmark sources backed by documented historical data. These are not part of the current implementation.
 
-## Screenshots
-
-Screenshots can be added here after capturing the dashboard, for example under `docs/images/`.
-
-## GitHub repository metadata
-
-- **Repository name:** `autonomous-trading-simulator`
-- **Description:** An autonomous AI-powered trading simulation platform featuring multi-agent trading strategies, OpenAI Agents SDK, MCP tool integrations, FastAPI, SQLite persistence, and a real-time TypeScript dashboard.
-- **Tagline:** Research thoughtfully. Trade virtually. Learn from every cycle.
-- **Topics:** `ai-agents`, `algorithmic-trading`, `trading-simulator`, `openai-agents-sdk`, `model-context-protocol`, `mcp`, `fastapi`, `sqlite`, `typescript`, `vite`, `financial-education`
-=======
-
->>>>>>> 34b344480223c2b975fed70f74eef75b3f74bdb0
